@@ -1,4 +1,29 @@
-## Hi there 👋
+# Johan D Binoy 👋
+
+Cybersecurity enthusiast interested in ethical hacking, penetration testing, and information security.
+
+### Currently Working On
+- Exploring OSINT and digital reconnaissance
+- Improving my cybersecurity fundamentals
+- Hands-on labs and CTF challenges
+- Participating in cybersecurity competitions
+
+  
+### Tools & Technologies
+
+- **Web Security:** Burp Suite, OWASP ZAP, SQLmap
+- **Penetration Testing:** Metasploit Framework, Nmap
+- **Reconnaissance:** Subfinder, theHarvester
+- **Network Analysis:** Wireshark
+- **Operating Systems:** Kali Linux, Linux
+
+### Reach Me
+- GitHub: [@TalkiestBugle64](https://github.com/TalkiestBugle64)
+- LinkedIn: Check Bio
+
+---
+
+*Always learning. Always exploring.*
 
 <!--
 **TalkiestBugle64/TalkiestBugle64** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
