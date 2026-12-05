@@ -20,7 +20,7 @@ Cybersecurity enthusiast interested in ethical hacking, penetration testing, and
 ### Reach Me
 - GitHub: [@TalkiestBugle64](https://github.com/TalkiestBugle64)
 - LinkedIn: Check Bio
-- TryHackme: [[TryHackMe](https://img.shields.io/badge/TryHackMe-Profile-C11111?style=flat-square&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/SmileWave)
+- TryHackme: [[TryHackMe](https://tryhackme.com/p/SmileWave)
 - HacktheBox: [Hack The Box](https://profile.hackthebox.com/profile/019f93d9-285b-7131-b31e-1b5b0d00cb4d)
 
 ---
